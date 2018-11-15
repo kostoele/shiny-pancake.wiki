@@ -1,0 +1,77 @@
+
+_**1.Business description**_
+
+The "Spreewaldgurken" is a small business, founded by family, living in the region of Lübenau (Spreewald). 
+The main idea of creating this business was to familiarize people with the beauty of Spreewald so they have the opportunity to get to know the hidden nature there.
+Our main goal is to sell our customers different types of trips, for example: family weekend trips, school trips, group trips, etc. We have customers from the entire Ger-many, and the countries around like Poland, Czech Republic, the Netherlands, etc.
+We are of course not the only one who came up to this business idea, so we are trying all the time to be different. On one hand we sell the ordinary group trip plans, and on the other we have thought also about the many couples, and the way how we can give them the best romantic experience in Spreewald.
+
+***
+
+
+_**2.	Look and feel requirements**_
+
+Provide general requirements of how the website should look and feel (colors, fonts, layout, decorative elements, etc.)
+The homepage should be structured, cleaned up and easy to handle. Each page is introduced by our header, which contains a banner (only on main-page), our logo and the navigation. The design of the banner is your decision. The logo is a hyperlink and should navigate to the main page.
+
+***
+
+
+_**3.	XML data file requirement**_
+
+The catalogue of all trips and packages will be developed with XML and also the page containing the contacts in the section “Contact”, like telephone number, email, facebook, etc.
+
+***
+
+
+_**4.	Audio/video requirement**_
+
+In our "About the region" section is one part “video” where you can find a video about the Spreewald.
+
+https://www.youtube.com/watch?v=qur0DjGMn5c
+
+
+***
+
+
+
+_**5.	SVG requirement**_
+
+
+***
+
+
+_**6.	Purpose and content of web pages with meaningful titles**_
+
+
+**Homepage:** short description
+
+**Contact:** our contact dates: email, phone, address… 
+
+**About us:** some information about us
+
+**Rating:** show all ratings from our customer in the last time
+
+**Concept:** description of the idea and the concept
+
+**Shop:**
+* **Overview**: show all shopping categories
+
+* 	 **Promotions**: special promotion-offers
+* 	 **Daytrip**: our offers for a daytrip
+* 	 **Holliday**: our offers for a longer trip (with hotel)
+* 	 **Sport**: offers for sport activities
+
+**About the region:**
+
+* 	 **Description**: some information about the region and special traditions
+* 	 **Photos**: some photos about the region and some tourism targets (which we offer)
+* 	 **Video**: a video about the region 
+* 	 **Wallpaper**: some beautiful wallpapers of the region
+
+
+***
+
+
+_**7. Design diagramm**_
+
