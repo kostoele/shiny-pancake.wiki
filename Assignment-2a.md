@@ -37,6 +37,16 @@ https://www.youtube.com/watch?v=qur0DjGMn5c
 
 _**5.	SVG requirement**_
 
+Insert pictures or create your own-designed images of funny cucumber.
+For example:
+![](http://www.gerd-paegert.de/CARTOONS/www.gerd-paegert.de/GURKEN_files/Kahnfahrt.jpg)
+![](http://www.gerd-paegert.de/CARTOONS/www.gerd-paegert.de/GURKEN_files/Kahngurken.jpg)
+![](https://www.unterspreewald.de/gemeinden/unterspreewald/images/top/300dpi_radgurke_big.jpg)
+![](http://www.baermich.de/bilder/maskottchen/gurke_.jpg)
+![](http://www.spree-gurken.de/images/product_images/original_images/schnurps_die_spreewaldgurke___c62.jpg)
+![](http://www.spreewald-ferienwohnung.info/bilder/spreewaldgurke.jpg)
+![](https://green-24.de/forum/gallery/image.php?mode=medium&album_id=1666&image_id=20427)
+
 
 ***
 
