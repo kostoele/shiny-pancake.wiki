@@ -98,4 +98,4 @@ https://www.youtube.com/watch?v=qur0DjGMn5c
 _**8. Design diagram**_
 
 link: https://docdro.id/iHgT8fC
-![](https://docdro.id/iHgT8fC)
+
