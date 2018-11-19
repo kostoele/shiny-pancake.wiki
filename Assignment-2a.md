@@ -99,3 +99,4 @@ _**8. Design diagram**_
 
 link: https://docdro.id/iHgT8fC
 
+![](https://github.com/kostoele/shiny-pancake/blob/master/designDiagram.PNG)
